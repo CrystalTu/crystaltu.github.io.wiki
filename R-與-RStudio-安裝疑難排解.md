@@ -1,17 +1,18 @@
 ## 安裝(Trouble Shooting)
 
 請依照不同作業系統下載，先安裝R、再安裝RStudio
-
-- [R Project](https://www.r-project.org/)
-- [R Studio](https://www.rstudio.com/)
+- [R Studio](https://www.rstudio.com/products/rstudio/download/)
 
 Win 7 若是使用中文名稱作為主要使用者帳號，RStudio可能會無法正常運作，建議另設一英文帳號安裝。
 
 ## 如何安裝套件？
 
 有兩種作法：
-1. install.package(“套件名稱”)  
+
+1. install.package(“套件名稱”)
 2. 使用UI: Tools -> Install Packages….
+
+*試試看：安裝 "deSolve" 套件
 
 ## 如何確定套件有安裝成功？
 
